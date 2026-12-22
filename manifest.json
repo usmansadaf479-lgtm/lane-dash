@@ -1,0 +1,13 @@
+{
+  "background_color": "#101820",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Lane Dash",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Lane Dash",
+  "start_url": "/",
+  "theme_color": "#2563eb",
+  "id": "/lane-dash/",
+  "description": "An exciting endless runner game. Dodge obstacles, jump, slide, collect coins and beat your high score!"
+}
