@@ -18,6 +18,14 @@
  <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#2563EB">
 </head>
+ <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js")
+        .catch(console.error);
+    });
+  }
+ </script>
 <body>
 <canvas id="game"></canvas>
 <div id="hud"><div class="pill">⭐ <span id="score">0</span></div><div class="pill">🪙 <span id="coins">0</span></div><div class="pill">BEST <span id="best">0</span></div></div>
